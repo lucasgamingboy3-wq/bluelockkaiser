@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Arena | BLUELOCKKAISER</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ background:#070B13;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+
+header{
+ padding:22px 7%;
+ background:#0B1220;
+ border-bottom:1px solid #24558A;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+.logo{font-weight:900;letter-spacing:2px}
+.logo span{color:#35A9FF}
+
+header a{
+ color:#55B8FF;
+ text-decoration:none;
+ font-size:12px;
+}
+
+.hero{
+ text-align:center;
+ padding:75px 20px;
+ background:radial-gradient(ellipse,#183C65,#070B13 75%);
+}
+
+.tag{
+ color:#42B4FF;
+ font-size:11px;
+ letter-spacing:4px;
+}
+
+h1{
+ font-size:clamp(38px,8vw,65px);
+ font-style:italic;
+ margin:20px 0;
+}
+
+.hero p{color:#A5B5CA}
+
+main{
+ max-width:1050px;
+ margin:auto;
+ padding:45px 22px;
+}
+
+h2{
+ font-size:20px;
+ letter-spacing:3px;
+ margin-bottom:22px;
+}
+
+h2 span{color:#42B4FF}
+
+.games{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:18px;
+}
+
+.game{
+ background:linear-gradient(120deg,#142944,#0D1727);
+ border:1px solid #28547D;
+ padding:25px;
+ border-radius:6px;
+ transition:.2s;
+}
+
+.game:hover{
+ transform:translateY(-4px);
+ border-color:#42B4FF;
+}
+
+.symbol{
+ font-size:38px;
+ margin-bottom:15px;
+}
+
+.game h3{margin-bottom:10px}
+
+.game p{
+ color:#91A6BF;
+ font-size:13px;
+ line-height:1.6;
+}
+
+.game a{
+ display:inline-block;
+ margin-top:18px;
+ background:#168CE0;
+ padding:11px 18px;
+ border-radius:4px;
+ color:white;
+ text-decoration:none;
+ font-size:12px;
+ font-weight:bold;
+}
+
+footer{
+ text-align:center;
+ padding:30px;
+ color:#6F89A7;
+ font-size:11px;
+}
+
+@media(max-width:600px){
+ .games{grid-template-columns:1fr}
+ header{padding:18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">BLUELOCK<span>KAISER</span></div>
+ <a href="index.html">← BACK HOME</a>
+</header>
+
+<section class="hero">
+ <div class="tag">PROJECT KAISER // 002</div>
+ <h1>ENTER THE <span style="color:#42B4FF">ARENA.</span></h1>
+ <p>Only the strongest survive the competition.</p>
+</section>
+
+<main>
+ <h2>YOUR <span>GAME LIBRARY</span></h2>
+
+ <div class="games">
+
+  <div class="game">
+   <div class="symbol">⚽</div>
+   <h3>FOOTBALL GAMES</h3>
+   <p>Discover football-inspired games and challenges.</p>
+   <a href="https://www.crazygames.com/t/soccer"
+      target="_blank" rel="noopener">PLAY GAMES →</a>
+  </div>
+
+  <div class="game">
+   <div class="symbol">🏎️</div>
+   <h3>RACING GAMES</h3>
+   <p>Compete for speed and victory.</p>
+   <a href="https://www.crazygames.com/t/racing"
+      target="_blank" rel="noopener">PLAY GAMES →</a>
+  </div>
+
+  <div class="game">
+   <div class="symbol">🕹️</div>
+   <h3>ARCADE GAMES</h3>
+   <p>Classic arcade-style entertainment.</p>
+   <a href="https://www.crazygames.com/t/arcade"
+      target="_blank" rel="noopener">PLAY GAMES →</a>
+  </div>
+
+  <div class="game">
+   <div class="symbol">🧩</div>
+   <h3>PUZZLE GAMES</h3>
+   <p>Put your brain to the test.</p>
+   <a href="https://www.crazygames.com/t/puzzle"
+      target="_blank" rel="noopener">PLAY GAMES →</a>
+  </div>
+
+ </div>
+</main>
+
+<footer>
+ BLUELOCKKAISER © 2026 // EGO IS EVERYTHING
+</footer>
+
+</body>
+</html>
